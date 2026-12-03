@@ -240,7 +240,8 @@ function submitForm() {
     document.getElementById("page3").classList.add("active");
 
     setTimeout(() => {
-       closeSurvey()
+       closeSurvey();
+       console.log('close')
       // const closeBtn_we = document.querySelector('.close-button');
       // if (closeBtn_we) closeBtn_we.click();
       //   document.getElementById("closeSurveyBtn").disabled = false;

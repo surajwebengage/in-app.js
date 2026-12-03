@@ -242,8 +242,8 @@ function submitForm() {
     setTimeout(() => {
        closeSurvey();
        console.log('close')
-      // const closeBtn_we = document.querySelector('.close-button');
-      // if (closeBtn_we) closeBtn_we.click();
+      const closeBtn_we = document.querySelector('.close-button');
+      if (closeBtn_we) closeBtn_we.click();
         document.getElementById("closeSurveyBtn").disabled = false;
     }, 7000);
 }

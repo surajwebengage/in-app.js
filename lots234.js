@@ -244,7 +244,7 @@ function submitForm() {
        console.log('close')
       // const closeBtn_we = document.querySelector('.close-button');
       // if (closeBtn_we) closeBtn_we.click();
-      //   document.getElementById("closeSurveyBtn").disabled = false;
+        document.getElementById("closeSurveyBtn").disabled = false;
     }, 7000);
 }
 

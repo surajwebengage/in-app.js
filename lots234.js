@@ -239,9 +239,10 @@ function submitForm() {
 
     document.getElementById("page3").classList.add("active");
 
-   setTimeout(() => {
+
         console.log("close");
         const closeBtn_we = document.querySelector(".close-button");
+      setTimeout(() => {
         if (closeBtn_we) closeBtn_we.click();
         document.getElementById("closeSurveyBtn").disabled = false;
         if (closeBtn_we) closeBtn_we.style.display = "none";

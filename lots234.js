@@ -241,15 +241,15 @@ function submitForm() {
 
 
 const closeBtn_we = document.getElementById("closeSurveyBtn");
+if (closeBtn_we) {
+    closeBtn_we.disabled = true;
+    closeBtn_we.style.display = "flex";
+}
+setTimeout(() => {
     if (closeBtn_we) {
-        closeBtn_we.disabled = true;
-        closeBtn_we.style.display = "flex";
+        closeBtn_we.disabled = false;
     }
-      setTimeout(() => {
-    if (closeBtn_we) {
-            closeBtn_we.disabled = false;
-        }
-    }, 5000);
+}, 5000);
 }
 
 

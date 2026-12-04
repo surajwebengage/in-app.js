@@ -240,13 +240,15 @@ function submitForm() {
     document.getElementById("page3").classList.add("active");
 
 
-        console.log("close");
-        const closeBtn_we = document.querySelector(".close-button");
+const closeBtn_we = document.getElementById("closeSurveyBtn");
+    if (closeBtn_we) {
+        closeBtn_we.disabled = true;
+        closeBtn_we.style.display = "flex";
+    }
       setTimeout(() => {
-        if (closeBtn_we) closeBtn_we.click();
-        document.getElementById("closeSurveyBtn").disabled = false;
-        if (closeBtn_we) closeBtn_we.style.display = "none";
-        closeSurvey();
+    if (closeBtn_we) {
+            closeBtn_we.disabled = false;
+        }
     }, 5000);
 }
 
